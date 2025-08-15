@@ -3,7 +3,7 @@ https://google.github.io/styleguide/javaguide.html
 기본적인 코드 컨벤션은 구글 자바 스타일 가이드를 따른다.
 
 ### 1 패키지 구조
-TODO : 추가 예정
+https://regular-snowdrop-139.notion.site/229790b4dd95802a8b25da891f7b2a36?pvs=74
 
 ---
 
@@ -91,13 +91,7 @@ import com.myproject.domain.User;
 
 ---
 
-### 7. 예외 처리
-
-TODO: 추가 예정
-
----
-
-### 8. 주석
+### 7. 주석
 
 - // 단일 줄 주석은 코드 위에
 - /* */ 여러 줄 주석도 위에 작성
