@@ -3,6 +3,34 @@ https://google.github.io/styleguide/javaguide.html
 기본적인 코드 컨벤션은 구글 자바 스타일 가이드를 따른다.
 
 ### 1 패키지 구조
+
+```
+src/main/java/com/coredisc
+├── presentation            # Presentation Layer: 클라이언트와 상호작용
+│   ├── controller          # API Endpoints (HTTP 요청 처리)
+│   └── dto                 # 데이터 전송 객체 (Request/Response)
+│
+├── application             # Application Layer: 유스케이스 처리
+│   ├── service             # 비즈니스 로직 흐름 제어, 트랜잭션 관리
+│   └── schedule            # 스케줄링 작업
+│
+├── domain                  # Domain Layer: 핵심 비즈니스 로직
+│   ├── model               # 도메인 모델 (Entity, VO)
+│   └── repository          # 데이터 영속성 인터페이스 정의
+│
+├── infrastructure          # Infrastructure Layer: 외부 시스템 연동, 기술 구현
+│   ├── repository          # 데이터 영속성 구현체 (JPA, etc.)
+│   └── aws.s3              # 외부 서비스(S3) 연동 구현
+│
+├── common                  # Common: 프로젝트 전반에서 사용되는 공통 모듈
+│   ├── apiPayload          # 공통 API 응답 형식
+│   ├── exception           # 커스텀 예외 처리
+│   └── util                # 유틸리티 클래스
+│
+└── security                # Security: 인증/인가 관련
+    ├── auth                # 인증 관련 로직
+    └── jwt                 # JWT 토큰 처리
+```
 https://regular-snowdrop-139.notion.site/229790b4dd95802a8b25da891f7b2a36?pvs=74
 
 ---
